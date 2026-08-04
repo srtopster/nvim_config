@@ -9,12 +9,5 @@ return {
       ["<C-k>"] = { "select_prev", "fallback" },
       ["<Tab>"] = { "accept", "fallback" },
     },
-
-
-
-    -- disable buffer completion
-    sources = {
-      default = {"lsp","path","snippets"}
-    }
   },
 }

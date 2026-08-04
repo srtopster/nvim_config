@@ -18,6 +18,9 @@ end
 -- Habilita corretor pt_br para ativar usar `set spell`
 vim.opt.spelllang = { 'pt_br' }
 
+-- Abre o menu inicial
+vim.keymap.set("n", "<leader>D", function() Snacks.dashboard() end, { desc = "Dashboard Window" })
+
 --mudar zoom neovide com ctrl + = e ctrl + -
 if vim.g.neovide then
   local function neovideScale(delta)
